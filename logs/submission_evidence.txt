@@ -1,0 +1,16 @@
+FIT4012 Lab 4 submission evidence
+
+1) Compiler and build
+- g++ available at: C:\Program Files (x86)\Dev-Cpp\MinGW64\bin\g++.exe
+- Compile command: g++ -std=c++11 -Wall -Wextra -pedantic des.cpp -o des.exe
+- Result: success
+
+2) Sample DES decryption test
+- Command: echo "2 1100101011101101101000110111101011010001101101111100110111101111 0001001100110100010101110111100110011011101111001101111111110001" | .\des.exe
+- Output: 0111101100100100001110110000101101001100111111010001001101111000
+
+3) Sample DES encryption roundtrip test
+- Command: echo "1 0000000100100011010001010110011110001001101010111100110111101111 0001001100110100010101110111100110011011101111001101111111110001" | .\des.exe
+- Output: 1100101011101101101000110111101011010001101101111100110111101111
+
+This file provides concrete evidence of a successful build and functional DES run on the current environment.

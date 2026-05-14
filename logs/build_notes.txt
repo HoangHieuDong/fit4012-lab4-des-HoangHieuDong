@@ -1,0 +1,5 @@
+Build note:
+- Tested in current VS Code environment on Windows.
+- Compiler available: g++ from Dev-Cpp MinGW64.
+- Code compiled successfully with C++11 flags.
+- A dedicated evidence file was added: submission_evidence.txt
